@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
+    <meta name="robots" content="noindex, nofollow">
     <!-- Security -->
     <meta http-equiv="Content-Security-Policy"
           content="default-src 'self' https: data:;
@@ -24,19 +24,25 @@
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxk61Ue8xeToUZI2KyVfPAgXWECiDq2KUHSA&s" alt="login">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7VmoyhG1NuJyu6TZoMMp09Y9oHakPE5IDqA&s" alt="security">
 
-        <h2>Login</h2>
+        <h2>Demo Access</h2>
 
-        <input type="text" id="username" placeholder="User ID">
-        <input type="password" id="password" placeholder="Access key">
+        <!-- Clear demo warning so humans and bots see it immediately -->
+        <div style="background:#ffecec;color:#990000;padding:8px;border-radius:4px;margin-bottom:8px;font-weight:bold;">
+            DEMO SITE — do not enter real credentials. This form is local-only and for demonstration.
+        </div>
 
-        <button id="loginBtn">Login</button>
+        <input type="text" id="username" placeholder="Display name (demo only)">
+        <input type="password" id="password" placeholder="Demo key (do not use real password)">
+
+        <button id="loginBtn">Enter Demo</button>
 
         <small>
-            No information is stored or transmitted.
-            Educational project only.
+            No information is stored or transmitted. Educational project only.
         </small>
     </div>
 </div>
+
+
 
 <!-- EXPENSE PAGE -->
 <div id="expensePage">
