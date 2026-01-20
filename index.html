@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Security -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self' https: data:;
+                   img-src 'self' https: data:;
+                   script-src 'self';
+                   style-src 'self' 'unsafe-inline';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+    <div class="login-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxk61Ue8xeToUZI2KyVfPAgXWECiDq2KUHSA&s" alt="login">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7VmoyhG1NuJyu6TZoMMp09Y9oHakPE5IDqA&s" alt="security">
+
+        <h2>Login</h2>
+
+        <input type="text" id="username" placeholder="User ID">
+        <input type="password" id="password" placeholder="Access key">
+
+        <button id="loginBtn">Login</button>
+
+        <small>
+            No information is stored or transmitted.
+            Educational project only.
+        </small>
+    </div>
+</div>
+
+<!-- EXPENSE PAGE -->
+<div id="expensePage">
+
+<header>
+    <h1>Expense Tracker</h1>
+</header>
+
+<div class="container">
+
+    <div class="image-row">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN283odhZBhaMZDlkiYRvxu2VqhQSskysKBg&s" alt="expense">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4HEOIPuJ8OLrDducdne0HiCvPH2zcSIonyw&s" alt="money">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ2hq5ouAf_erg0HWkUrWrb5FcxZrglw53Eg&s" alt="budget">
+    </div>
+
+    <h2>Add Expense</h2>
+
+    <div class="form-group">
+        <label>Expense Name</label>
+        <input type="text" id="ename">
+    </div>
+
+    <div class="form-group">
+        <label>Amount (₹)</label>
+        <input type="number" id="amount">
+    </div>
+
+    <div class="form-group">
+        <label>Type</label>
+        <select id="type">
+            <option value="expense">Expense</option>
+            <option value="income">Income</option>
+        </select>
+    </div>
+
+    <button id="addBtn">Add Expense</button>
+
+    <div class="summary">
+        <div class="box">Income<br>₹ <span id="income">0</span></div>
+        <div class="box">Expense<br>₹ <span id="expense">0</span></div>
+        <div class="box">Balance<br>₹ <span id="balance">0</span></div>
+    </div>
+
+    <h2>Expense History</h2>
+    <ul id="list"></ul>
+
+</div>
+
+<footer>
+    <p>College Mini Project – Expense Tracker</p>
+</footer>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
